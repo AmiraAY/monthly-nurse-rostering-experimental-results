@@ -29,7 +29,7 @@ Format: CSV, UTF-8, comma-separated, `.` as decimal separator. Times are in seco
 
 | Solver | Version | Cores | Settings |
 |---|---|---|---|
-| SCIP | 10.0, bundled with OR-Tools 9.15 | 1 | Default parameters. This build has no symmetry detection. |
+| SCIP | 10.0, bundled with OR-Tools 9.15 | 1 | Default parameters. |
 | CP-SAT | 9.15 | 8 | `num_workers: 8`, other parameters at their defaults. It receives the MILP model through the OR-Tools linear solver interface. |
 | Choco | 6.0.2 | 1 | `pickOnDom` heuristic, Luby restarts and nogood recording. Redundant constraints bound the objective. |
 
@@ -52,7 +52,7 @@ A **configuration** is a solver with a formulation: `SCIP-MILP` and `CP-SAT-MILP
 | `scenario_id` | `SC01` to `SC32`, numbered by increasing number of agents. The three instances of a scenario have the same agents and work shifts; they differ in horizon and absences. |
 | `horizon_weeks` | Planning horizon: 1, 2 or 5 weeks. |
 | `n_agents` | Number of agents. |
-| `n_shifts` | Number of shifts, i.e., distinct (start time, end time, working duration) of the tasks: those of the work tasks and those of the absence tasks. It is the alphabet of the automata, without the rest symbol. It can differ between the instances of a scenario, since absences are drawn at random. |
+| `n_shifts` | Number of shifts, i.e., distinct (start time, end time, working duration) of the tasks: those of the work tasks and those of the absence tasks. |
 | `n_work_shifts` | Number of work shifts, i.e., shifts of the work tasks. It is the same for the three instances of a scenario. |
 | `shortest_shift_min`, `longest_shift_min` | Shortest and longest working duration of a work shift. |
 | `n_work_tasks` | Work tasks: one per work shift and day with a positive requirement. |

@@ -1,5 +1,7 @@
 # French Monthly Nurse Rostering with SCIP, Choco and CP-SAT: Complete Experimental Results
 
+Authors: Amira Mastouri (IMT Atlantique, LS2N, UMR CNRS 6004, and ASYS, Nantes, France), Odile Bellenguez and Charles Prud'homme (IMT Atlantique, LS2N, UMR CNRS 6004, Nantes, France).
+
 Supplementary material for the article *French Monthly Nurse Rostering: Coverage Maximization while considering Absences* (under review). It gives the characteristics of the 96 instances and every run of the main and performance variability experiments of the article.
 
 ## Files
@@ -11,13 +13,13 @@ Supplementary material for the article *French Monthly Nurse Rostering: Coverage
 | `results/main_experiment_progress.csv` | One row per improvement of the incumbent or of the upper bound during these runs (5,200 rows). |
 | `results/variability_experiment_results.csv` | One row per run of the performance variability experiment (1,470 rows). |
 | `results/automata_sizes.csv` | One row per instance and automaton posted by the CP formulations (672 rows). |
-| `Finite_Automata_for_French_Nurse_Rostering_Constraints.pdf` | Research report on the automata of the CP formulations, cited in Section 4.2 of the article. |
+| `Finite_Automata_for_French_Nurse_Rostering_Constraints.pdf` | Research report on the automata of the CP formulations. |
 
 The CSV files are linked by `instance_id`, and the results files also by `configuration`.
 
 Format: CSV, UTF-8, comma-separated, `.` as decimal separator. Times are in seconds (`_s`), durations in minutes (`_min`) and rates in percent (`_pct`, rounded to 4 decimals). An empty cell means that the value does not apply or that the solver does not report it. It never stands for zero.
 
-**Research report.** The report gives the construction, correctness and size of the automata that the CP formulations post for Constraints 2.2 to 2.4 of the article (daily rest, rolling rest hours and rolling rest days, called Rules 1 to 3 in the report), and how several of them are combined into a single automaton (formulations `Few`, `Sum-Few` and `Mono`). Its Section 8 summarizes the sizes of these automata on the 96 instances, and `results/automata_sizes.csv` gives them per instance and automaton (for Rules 1 and 2, Table 4 of the report gives the automata unfolded over their windows, whereas the CSV file gives them as built). The columns `automata_states` and `automata_transitions` of the results files give their totals per instance and formulation. The report is anonymized for review.
+**Research report.** The report gives the construction, correctness and size of the automata that the CP formulations post for Constraints 2.2 to 2.4 of the article (daily rest, rolling rest hours and rolling rest days, called Rules 1 to 3 in the report), and how several of them are combined into a single automaton (formulations `Few`, `Sum-Few` and `Mono`). Its Section 8 summarizes the sizes of these automata on the 96 instances, and `results/automata_sizes.csv` gives them per instance and automaton (for Rules 1 and 2, Table 4 of the report gives the automata unfolded over their windows, whereas the CSV file gives them as built). The columns `automata_states` and `automata_transitions` of the results files give their totals per instance and formulation. The report has been submitted to the HAL open archive and is provided here until it is publicly available there.
 
 ## Experimental setting
 
